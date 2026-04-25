@@ -58,15 +58,11 @@ Users can:
 - Create React App
 - PostCSS + Autoprefixer
 - React Testing Library + Jest DOM
-- GitHub Actions (CI)
 
 ## Project Structure
 
 ```
 blog-analytics-platform2/
-├── .github/
-│   └── workflows/
-│       └── ci.yml                # Build and test workflow
 ├── public/
 │   ├── index.html
 │   ├── manifest.json
